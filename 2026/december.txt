@@ -1,2 +1,3 @@
 tuesday dec 1: happy december! i didn't do any coding today, i was busy with school. i did one coddy lesson and thats it.
 wednesday dec 2: today i progressed on coddy and learned inheritance, and applied that knowledge to my zelda class file. anyways productive day.
+thursday dec 3: today i progressed on coddy and learned more inheritance, like the super() and multiple inheritance concepts. i'll be skipping the zelda class file today to avoid burnout, and also since i need to get to bed soon. i've been busy with school, but hopefully this weekend, i have time to work on the visual novel project, or start my youtube channel finally. anyways productive day.
