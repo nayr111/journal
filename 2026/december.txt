@@ -18,3 +18,4 @@ thursday dec 17: same thing as the previous few days, too busy for projects. tom
 friday dec 18: ok! no coddy today but ive been relaxing and resting, school's been brutal but its now christmas break, im going to work on my projects starting tomorrow maybe?
 saturday dec 19: no coddy, no coding, (still taking a break, ill be back soon), but i worked on other non coding projects to help me settle into my workflow again, ill be coding again soon!
 sunday dec 20: i finally progressed on coddy today! i also worked on a small project and messed around in vscode to slowly settle back into coding.
+monday dec 21: i progressed on coddy today, and worked on the visual novel, i finished scripting the first path of phase 3, i plan to script the second path tomorrow and then finish and finalize the script by christmas.
